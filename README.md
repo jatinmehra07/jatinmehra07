@@ -61,12 +61,6 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
     <td><a href="https://github.com/jatinmehra07/sif-tracker-v2">Repo</a> · <a href="https://sif-tracker-v2.vercel.app">Live</a></td>
   </tr>
   <tr>
-    <td><strong>SIF360</strong></td>
-    <td>Real-time analytics dashboard for Indian SIFs covering daily AMFI NAVs, quarterly AAUM, and Gemini-assisted fund insights.</td>
-    <td>React 19 · Vite · Express · Neon Postgres · Gemini</td>
-    <td><a href="https://github.com/jatinmehra07/sif360">Repo</a></td>
-  </tr>
-  <tr>
     <td><strong>AI Fitness Trainer (codeflex.ai)</strong></td>
     <td>Voice-first AI fitness coach delivering personalized workout routines and diet plans with real-time coaching.</td>
     <td>Next.js 16 · Vapi AI · Gemini · Convex · Clerk</td>
