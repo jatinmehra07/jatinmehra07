@@ -82,7 +82,13 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
     <td><strong>Medical RAG Chatbot</strong></td>
     <td>Containerized retrieval-augmented medical Q&amp;A assistant with vector search, Flask API, and Jenkins CI/CD.</td>
     <td>Python · LangChain · Groq · FAISS · Docker · Jenkins</td>
-    <td><a href="https://github.com/jatinmehra07/Medical-ChatBot">Repo</a></td>
+    <td><a href="https://github.com/jatinmehra07/Medical-ChatBot">Repo</a> · <a href="https://medical-chatbot-a8lx.onrender.com">Live</a></td>
+  </tr>
+  <tr>
+    <td><strong>Chatty (Realtime Chat App)</strong></td>
+    <td>Full-stack MERN messaging app with Socket.io live chat, online presence, JWT auth, Cloudinary media, and DaisyUI themes.</td>
+    <td>MongoDB · Express · React · Node · Socket.io · Zustand</td>
+    <td><a href="https://github.com/jatinmehra07/fullstack-chat-app">Repo</a> · <a href="https://fullstack-chat-app-hcp3.onrender.com">Live</a></td>
   </tr>
   <tr>
     <td><strong>UPI Analytics Dashboard</strong></td>
@@ -137,7 +143,23 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
       <br /><strong>MasterClass (Courses Platform)</strong> — <a href="https://learning-courses-site-r1o4.vercel.app">Live Demo</a> · <a href="https://github.com/jatinmehra07/Learning_Courses_site">Source</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://medical-chatbot-a8lx.onrender.com">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/Medical-ChatBot/main/docs/preview.png" alt="AI Medical RAG Chatbot live screenshot" width="100%" />
+      </a>
+      <br /><strong>AI Medical Chatbot (RAG)</strong> — <a href="https://medical-chatbot-a8lx.onrender.com">Live Demo</a> · <a href="https://github.com/jatinmehra07/Medical-ChatBot">Source</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://fullstack-chat-app-hcp3.onrender.com">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/fullstack-chat-app/main/docs/preview.png" alt="Chatty full-stack realtime chat app live screenshot" width="100%" />
+      </a>
+      <br /><strong>Chatty (Realtime Chat App)</strong> — <a href="https://fullstack-chat-app-hcp3.onrender.com">Live Demo</a> · <a href="https://github.com/jatinmehra07/fullstack-chat-app">Source</a>
+    </td>
+  </tr>
 </table>
+
+<sub>Render free-tier demos (AI Medical Chatbot, Chatty) may take ~30–60s to wake on first load.</sub>
 
 <br />
 
