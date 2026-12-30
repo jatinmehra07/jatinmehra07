@@ -8,6 +8,9 @@
 </div>
 
 <p align="center">
+  <a href="https://jatin-mehra-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/jatin-m-869504295">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -47,9 +50,9 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
   </tr>
   <tr>
     <td><strong>HireShield AI</strong></td>
-    <td>Multi-modal recruitment threat intelligence &amp; corporate forensics engine detecting fake offers, HR scams, and spoofed domains via OSINT + Gemini.</td>
+    <td>Multi-modal job scam &amp; offer-letter forensics engine (fake offers, HR call checks, CIN verification) powered by Gemini + FastAPI OSINT.</td>
     <td>React 19 · TypeScript · FastAPI · Gemini · OpenCV · WHOIS/DNS</td>
-    <td><a href="https://github.com/jatinmehra07/hireshield-ai">Repo</a></td>
+    <td><a href="https://github.com/jatinmehra07/hireshield-ai">Repo</a> · <a href="https://ai-dteect.vercel.app">Live</a></td>
   </tr>
   <tr>
     <td><strong>SIF Tracker v2</strong></td>
@@ -64,13 +67,13 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
     <td><a href="https://github.com/jatinmehra07/sif360">Repo</a></td>
   </tr>
   <tr>
-    <td><strong>AI Fitness Trainer</strong></td>
-    <td>Voice-first AI workout coach delivering personalized training plans and real-time coaching sessions.</td>
+    <td><strong>AI Fitness Trainer (codeflex.ai)</strong></td>
+    <td>Voice-first AI fitness coach delivering personalized workout routines and diet plans with real-time coaching.</td>
     <td>Next.js 16 · Vapi AI · Gemini · Convex · Clerk</td>
     <td><a href="https://github.com/jatinmehra07/fitness-trainer-ai-agent">Repo</a> · <a href="https://fitness-trainer-ai-agent-b8cr.vercel.app">Live</a></td>
   </tr>
   <tr>
-    <td><strong>Video Interview Platform</strong></td>
+    <td><strong>Video Interview Platform (Code Sync)</strong></td>
     <td>End-to-end technical interview suite with HD video calls, live multi-language Monaco code editor, scheduling, and role-based feedback.</td>
     <td>Next.js 14 · Stream Video · Monaco · Convex · Clerk</td>
     <td><a href="https://github.com/jatinmehra07/video-interview-platform">Repo</a> · <a href="https://hbj-phi.vercel.app">Live</a></td>
@@ -88,16 +91,51 @@ I'm **Jatin Mehra**, an MCA candidate at **Galgotias University (2024–2026)** 
     <td><a href="https://github.com/jatinmehra07/UPI-Transaction-Power-BI-Project">Repo</a></td>
   </tr>
   <tr>
-    <td><strong>Learning Courses Platform</strong></td>
-    <td>Full-stack SaaS course storefront with Stripe checkout, transactional emails, and Redis rate limiting.</td>
+    <td><strong>Learning Courses Platform (MasterClass)</strong></td>
+    <td>Full-stack project-based course marketplace with Stripe checkout, Pro subscriptions, transactional emails, and Redis rate limiting.</td>
     <td>Next.js 14 · Stripe · Convex · Clerk · Resend · Upstash</td>
-    <td><a href="https://github.com/jatinmehra07/Learning_Courses_site">Repo</a></td>
+    <td><a href="https://github.com/jatinmehra07/Learning_Courses_site">Repo</a> · <a href="https://learning-courses-site-r1o4.vercel.app">Live</a></td>
   </tr>
   <tr>
     <td><strong>Face Recognition Attendance</strong></td>
     <td>Biometric attendance tracker with MobileNetV2 mask detection, encrypted storage, and a Streamlit reporting dashboard.</td>
     <td>Python · TensorFlow · OpenCV · Streamlit · scikit-learn</td>
     <td><a href="https://github.com/jatinmehra07/face-recognition-attendance-system">Repo</a></td>
+  </tr>
+</table>
+
+<br />
+
+## Live Deployment Previews
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://ai-dteect.vercel.app">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/hireshield-ai/main/docs/preview.png" alt="HireShield AI live screenshot" width="100%" />
+      </a>
+      <br /><strong>HireShield.AI</strong> — <a href="https://ai-dteect.vercel.app">Live Demo</a> · <a href="https://github.com/jatinmehra07/hireshield-ai">Source</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://sif-tracker-v2.vercel.app">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/sif-tracker-v2/main/docs/preview.png" alt="SIF Tracker v2 live screenshot" width="100%" />
+      </a>
+      <br /><strong>SIF Tracker v2</strong> — <a href="https://sif-tracker-v2.vercel.app">Live Demo</a> · <a href="https://github.com/jatinmehra07/sif-tracker-v2">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://fitness-trainer-ai-agent-b8cr.vercel.app">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/fitness-trainer-ai-agent/main/docs/preview.png" alt="codeflex.ai AI Fitness Trainer live screenshot" width="100%" />
+      </a>
+      <br /><strong>codeflex.ai (AI Fitness Trainer)</strong> — <a href="https://fitness-trainer-ai-agent-b8cr.vercel.app">Live Demo</a> · <a href="https://github.com/jatinmehra07/fitness-trainer-ai-agent">Source</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://learning-courses-site-r1o4.vercel.app">
+        <img src="https://raw.githubusercontent.com/jatinmehra07/Learning_Courses_site/main/docs/preview.png" alt="MasterClass Learning Courses Platform live screenshot" width="100%" />
+      </a>
+      <br /><strong>MasterClass (Courses Platform)</strong> — <a href="https://learning-courses-site-r1o4.vercel.app">Live Demo</a> · <a href="https://github.com/jatinmehra07/Learning_Courses_site">Source</a>
+    </td>
   </tr>
 </table>
 
